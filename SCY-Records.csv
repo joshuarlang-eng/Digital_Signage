@@ -21,19 +21,19 @@ Agegroup,Gender,Event,Time,Name,Date
 8U,F,25 Free,15.77,Finley Lewis,2026-11-06
 8U,F,50 Free,35.17,Finley T Lewis,2026-10-03
 8U,F,100 Free,81.8,Finley T Lewis,2026-10-03
-8U,F,200 Free,195.89,Finley Lewis,2026-01-30
+8U,F,200 Free,182.91,Finley Lewis,2026-12-04
 8U,F,500 Free,476.32,Finley Lewis,2026-11-06
 8U,F,25 Back,19.16,Finley Lewis,2026-11-06
 8U,F,50 Back,41.69,Finley Lewis,2026-11-06
-8U,F,100 Back,92.97,Finley T Lewis,2026-10-03
+8U,F,100 Back,88.27,Finley Lewis,2026-12-04
 8U,F,25 Breast,22.29,Kendall Overby,2025-12-13
 8U,F,50 Breast,49.71,Reagan Conley,2018-11-09
 8U,F,100 Breast,119.84,Finley T Lewis,2026-10-03
 8U,F,25 Fly,16.55,Finley Lewis,2026-11-06
-8U,F,50 Fly,43.3,Finley Lewis,2026-11-06
-8U,F,100 Fly,106.9,Finley T Lewis,2026-10-03
+8U,F,50 Fly,39.77,Finley Lewis,2026-12-04
+8U,F,100 Fly,101.04,Finley Lewis,2026-12-04
 8U,F,100 IM,95.68,Finley T Lewis,2026-10-03
-8U,F,200 IM,226.81,Finley Lewis,2025-11-07
+8U,F,200 IM,203.69,Finley Lewis,2026-12-04
 8U,M,25 Free,15.96,John Dollar,2025-12-13
 8U,M,50 Free,35.36,Maxwell Alred,2025-11-07
 8U,M,100 Free,78.17,Maxwell Alred,2025-02-07
@@ -106,7 +106,7 @@ Agegroup,Gender,Event,Time,Name,Date
 11-12,F,200 IM,165.36,Aubrey Lang,2022-07-30
 11-12,F,400 IM,361.97,Aubrey Lang,2022-07-30
 11-12,M,25 Free,13.58,Cole Everett,2022-07-30
-11-12,M,50 Free,26.57,Brody Franklin,2023-02-05
+11-12,M,50 Free,26.29,Jace Duncan,2026-12-04
 11-12,M,100 Free,58.51,Jacob P Franklin,2025-02-07
 11-12,M,200 Free,126.69,Jace Duncan,2026-11-06
 11-12,M,500 Free,339.94,Jace Duncan,2026-11-06
@@ -119,10 +119,10 @@ Agegroup,Gender,Event,Time,Name,Date
 11-12,M,100 Breast,75.85,Brody Franklin,2023-02-05
 11-12,M,200 Breast,163.76,Jace Duncan,2026-11-06
 11-12,M,25 Fly,14.14,Jace Duncan,2025-10-17
-11-12,M,50 Fly,28.09,Jace C Duncan,2026-10-03
-11-12,M,100 Fly,62.57,Jace Duncan,2026-11-06
+11-12,M,50 Fly,27.39,Jace Duncan,2026-12-04
+11-12,M,100 Fly,59.98,Jace Duncan,2026-12-04
 11-12,M,200 Fly,142.68,Jace Duncan,2026-11-06
-11-12,M,100 IM,67.27,Jacob P Franklin,2025-02-07
+11-12,M,100 IM,63.71,Jace Duncan,2026-12-04
 11-12,M,200 IM,141.09,Jace Duncan,2026-11-06
 11-12,M,400 IM,317.54,Michael W Alred,2024-11-08
 13-14,F,25 Free,12.58,Anderly Shumate,2024-09-28
@@ -152,17 +152,17 @@ Agegroup,Gender,Event,Time,Name,Date
 13-14,M,1000 Free,694.9,Michael W Alred,2026-01-30
 13-14,M,1650 Free,1171.97,Michael W Alred,2026-02-28
 13-14,M,25 Back,14.37,Brody Franklin,2023-11-04
-13-14,M,50 Back,27.29,Gage Martin,2026-11-06
+13-14,M,50 Back,26.99,Gage Martin,2026-12-04
 13-14,M,100 Back,58.76,Gage Martin,2026-11-06
 13-14,M,200 Back,130.7,Gage Martin,2026-11-06
-13-14,M,50 Breast,31.79,Jacob P Franklin,2026-02-06
+13-14,M,50 Breast,31.06,Gage Martin,2026-12-04
 13-14,M,100 Breast,63.53,Brody K Franklin,2025-02-07
-13-14,M,200 Breast,154.44,Jacob P Franklin,2026-02-06
-13-14,M,50 Fly,27.31,Gage Martin,2026-11-06
+13-14,M,200 Breast,152.34,Michael W Alred,2026-12-04
+13-14,M,50 Fly,26.86,Jacob P Franklin,2026-12-04
 13-14,M,100 Fly,58.69,Michael W Alred,2026-10-03
 13-14,M,200 Fly,140.37,Michael W Alred,2025-12-05
 13-14,M,100 IM,61.48,Gage Martin,2026-10-03
-13-14,M,200 IM,135.39,Jacob P Franklin,2026-11-06
+13-14,M,200 IM,133.67,Michael W Alred,2026-12-04
 13-14,M,400 IM,283.89,Michael W Alred,2026-10-03
 Senior,F,25 Free,12.51,Liza Kate Edwards,2022-07-29
 Senior,F,50 Free,25.73,Bailee Parks,2019-01-25
@@ -179,11 +179,11 @@ Senior,F,50 Breast,33.0,Anderly Shumate,2026-02-06
 Senior,F,100 Breast,72.95,Anderly Shumate,2026-02-06
 Senior,F,200 Breast,165.77,Liza Kate Edwards,2022-11-13
 Senior,F,25 Fly,15.71,Anderly Shumate,2023-11-04
-Senior,F,50 Fly,28.93,Aubrey Lang,2026-02-06
+Senior,F,50 Fly,28.81,Aubrey Lang,2026-12-04
 Senior,F,100 Fly,67.99,Aubrey Lang,2026-02-06
 Senior,F,200 Fly,162.6,Aubrey Lang,2025-12-05
 Senior,F,100 IM,67.56,Mkayla Still,2019-01-25
-Senior,F,200 IM,153.45,Aubrey Lang,2025-10-17
+Senior,F,200 IM,146.7,Aubrey Lang,2026-12-04
 Senior,F,400 IM,333.23,Aubrey Lang,2025-12-05
 Senior,M,25 Free,10.71,Hayden Williams,2022-03-26
 Senior,M,50 Free,22.46,Peyton Troxtel,2025-02-21
@@ -193,7 +193,7 @@ Senior,M,500 Free,331.36,Wilson Lemke,2022-10-15
 Senior,M,1650 Free,1247.73,Wilson Lemke,2023-01-28
 Senior,M,50 Back,25.74,Peyton Troxtel,2025-02-21
 Senior,M,100 Back,57.42,Peyton Troxtel,2025-02-07
-Senior,M,200 Back,141.36,Judah Davis,2026-11-06
+Senior,M,200 Back,135.91,Judah Davis,2026-12-04
 Senior,M,50 Breast,26.74,Colby Franklin,2023-02-24
 Senior,M,100 Breast,58.2,Colby Franklin,2023-02-05
 Senior,M,200 Breast,134.62,Colby R Franklin,2023-02-24
