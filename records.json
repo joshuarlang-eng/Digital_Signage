@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T17:23:41.114866",
+  "last_updated": "2026-12-19T15:13:49.631717",
   "team": "MCSC",
-  "meet_processed": "2026 SE Christmas in Auburn",
+  "meet_processed": "2026 MCSC Beat the Grinch",
   "total_records": 204,
   "groups": [
     {
@@ -257,7 +257,7 @@
           "time_formatted": "3:02.91",
           "name": "Finley Lewis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "500 Free",
@@ -297,7 +297,7 @@
           "time_formatted": "1:28.27",
           "name": "Finley Lewis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "25 Breast",
@@ -347,7 +347,7 @@
           "time_formatted": "39.77",
           "name": "Finley Lewis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Fly",
@@ -357,17 +357,17 @@
           "time_formatted": "1:41.04",
           "name": "Finley Lewis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 IM",
           "stroke": "IM",
           "distance": 100,
-          "time": 95.68,
-          "time_formatted": "1:35.68",
-          "name": "Finley T Lewis",
-          "date": "2026-10-03",
-          "is_new": false
+          "time": 91.54,
+          "time_formatted": "1:31.54",
+          "name": "Finley Lewis",
+          "date": "2026-12-19",
+          "is_new": true
         },
         {
           "event": "200 IM",
@@ -377,7 +377,7 @@
           "time_formatted": "3:23.69",
           "name": "Finley Lewis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -1152,7 +1152,7 @@
           "time_formatted": "26.29",
           "name": "Jace Duncan",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Free",
@@ -1282,7 +1282,7 @@
           "time_formatted": "27.39",
           "name": "Jace Duncan",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Fly",
@@ -1292,7 +1292,7 @@
           "time_formatted": "59.98",
           "name": "Jace Duncan",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "200 Fly",
@@ -1312,7 +1312,7 @@
           "time_formatted": "1:03.71",
           "name": "Jace Duncan",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "200 IM",
@@ -1630,7 +1630,7 @@
           "time_formatted": "26.99",
           "name": "Gage Martin",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Back",
@@ -1660,7 +1660,7 @@
           "time_formatted": "31.06",
           "name": "Gage Martin",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Breast",
@@ -1680,7 +1680,7 @@
           "time_formatted": "2:32.34",
           "name": "Michael W Alred",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "50 Fly",
@@ -1690,7 +1690,7 @@
           "time_formatted": "26.86",
           "name": "Jacob P Franklin",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Fly",
@@ -1730,7 +1730,7 @@
           "time_formatted": "2:13.67",
           "name": "Michael W Alred",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "400 IM",
@@ -1825,11 +1825,11 @@
           "event": "50 Back",
           "stroke": "Back",
           "distance": 50,
-          "time": 32.7,
-          "time_formatted": "32.70",
-          "name": "Anderly Shumate",
-          "date": "2026-02-06",
-          "is_new": false
+          "time": 31.52,
+          "time_formatted": "31.52",
+          "name": "Aubrey Lang",
+          "date": "2026-12-19",
+          "is_new": true
         },
         {
           "event": "100 Back",
@@ -1909,7 +1909,7 @@
           "time_formatted": "28.81",
           "name": "Aubrey Lang",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "100 Fly",
@@ -1949,7 +1949,7 @@
           "time_formatted": "2:26.70",
           "name": "Aubrey Lang",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "400 IM",
@@ -2058,7 +2058,7 @@
           "time_formatted": "2:15.91",
           "name": "Judah Davis",
           "date": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "event": "50 Breast",
@@ -2124,11 +2124,11 @@
           "event": "100 IM",
           "stroke": "IM",
           "distance": 100,
-          "time": 60.84,
-          "time_formatted": "1:00.84",
-          "name": "Colby Franklin",
-          "date": "2022-03-26",
-          "is_new": false
+          "time": 58.57,
+          "time_formatted": "58.57",
+          "name": "Brody K Franklin",
+          "date": "2026-12-19",
+          "is_new": true
         },
         {
           "event": "200 IM",
@@ -2382,7 +2382,7 @@
       "time_formatted": "3:02.91",
       "name": "Finley Lewis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "8U",
@@ -2422,7 +2422,7 @@
       "time_formatted": "1:28.27",
       "name": "Finley Lewis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "8U",
@@ -2472,7 +2472,7 @@
       "time_formatted": "39.77",
       "name": "Finley Lewis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "8U",
@@ -2482,17 +2482,17 @@
       "time_formatted": "1:41.04",
       "name": "Finley Lewis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "8U",
       "gender": "F",
       "event": "100 IM",
-      "time": 95.68,
-      "time_formatted": "1:35.68",
-      "name": "Finley T Lewis",
-      "date": "2026-10-03",
-      "is_new": false
+      "time": 91.54,
+      "time_formatted": "1:31.54",
+      "name": "Finley Lewis",
+      "date": "2026-12-19",
+      "is_new": true
     },
     {
       "agegroup": "8U",
@@ -2502,7 +2502,7 @@
       "time_formatted": "3:23.69",
       "name": "Finley Lewis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "8U",
@@ -3232,7 +3232,7 @@
       "time_formatted": "26.29",
       "name": "Jace Duncan",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "11-12",
@@ -3362,7 +3362,7 @@
       "time_formatted": "27.39",
       "name": "Jace Duncan",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "11-12",
@@ -3372,7 +3372,7 @@
       "time_formatted": "59.98",
       "name": "Jace Duncan",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "11-12",
@@ -3392,7 +3392,7 @@
       "time_formatted": "1:03.71",
       "name": "Jace Duncan",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "11-12",
@@ -3692,7 +3692,7 @@
       "time_formatted": "26.99",
       "name": "Gage Martin",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "13-14",
@@ -3722,7 +3722,7 @@
       "time_formatted": "31.06",
       "name": "Gage Martin",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "13-14",
@@ -3742,7 +3742,7 @@
       "time_formatted": "2:32.34",
       "name": "Michael W Alred",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "13-14",
@@ -3752,7 +3752,7 @@
       "time_formatted": "26.86",
       "name": "Jacob P Franklin",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "13-14",
@@ -3792,7 +3792,7 @@
       "time_formatted": "2:13.67",
       "name": "Michael W Alred",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "13-14",
@@ -3878,11 +3878,11 @@
       "agegroup": "Senior",
       "gender": "F",
       "event": "50 Back",
-      "time": 32.7,
-      "time_formatted": "32.70",
-      "name": "Anderly Shumate",
-      "date": "2026-02-06",
-      "is_new": false
+      "time": 31.52,
+      "time_formatted": "31.52",
+      "name": "Aubrey Lang",
+      "date": "2026-12-19",
+      "is_new": true
     },
     {
       "agegroup": "Senior",
@@ -3962,7 +3962,7 @@
       "time_formatted": "28.81",
       "name": "Aubrey Lang",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "Senior",
@@ -4002,7 +4002,7 @@
       "time_formatted": "2:26.70",
       "name": "Aubrey Lang",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "Senior",
@@ -4102,7 +4102,7 @@
       "time_formatted": "2:15.91",
       "name": "Judah Davis",
       "date": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "agegroup": "Senior",
@@ -4168,11 +4168,11 @@
       "agegroup": "Senior",
       "gender": "M",
       "event": "100 IM",
-      "time": 60.84,
-      "time_formatted": "1:00.84",
-      "name": "Colby Franklin",
-      "date": "2022-03-26",
-      "is_new": false
+      "time": 58.57,
+      "time_formatted": "58.57",
+      "name": "Brody K Franklin",
+      "date": "2026-12-19",
+      "is_new": true
     },
     {
       "agegroup": "Senior",
